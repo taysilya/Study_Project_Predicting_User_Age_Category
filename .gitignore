@@ -1,0 +1,39 @@
+# Private datasets
+*.csv
+*.tsv
+*.xlsx
+*.xls
+data/*
+!data/
+!data/README.md
+
+# Generated model artifacts
+*.joblib
+*.pkl
+*.pickle
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
